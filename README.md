@@ -8,7 +8,7 @@ This is architectural inspiration only. HaltTrace does not depend on spdlog, doe
 
 HaltTrace is observational only. It does not approve, deny, retry, veto, emit host control JSON, or send network traffic by default.
 
-> Portfolio position: coding-agent observability, hook/plugin adapters, local diagnostic tooling.
+> Portfolio position: Agent Verification Stack (HaltTrace + Signature Harness, 2026.05). Failure capture for coding agents; the completion verdict lives in [Signature Harness](https://github.com/FrogRim/signature-harness).
 
 ## Why This Problem
 
